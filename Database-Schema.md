@@ -17,6 +17,7 @@
 |  id         | integer     | not null, primary key|
 | album_title | text        | not null |
 | user_id     | integer     | not null, foreign key |
+| image_url   | string      | not null |
 |created_at   | datetime    | not null |
 |updated_at   | datetime    | not null |
 + ```user_id``` references ```users``` table
@@ -28,6 +29,7 @@
 |id           | integer     | not null, primary key|
 |song_title   | string      | not null, unique |
 | album_id    | string      | |
+| image_url   | string      | |
 | source_url  | string      | not null |
 | user_id     | integer     | not null, foreign key |
 |created_at   | datetime    | not null |
