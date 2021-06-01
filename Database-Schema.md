@@ -43,7 +43,17 @@
 | ----------- | ----------- | ----------- |
 |id           | integer     | not null, primary key|
 |playlist_title| string      | not null |
-|  track_id   | string      | not null, foreign key |
+| user_id     | integer     | not null, foreign key |
+|created_at   | datetime    | not null |
+|updated_at   | datetime    | not null |
+
++ ```user_id``` references ```users``` table
+
+## ```playlist_track_joins```
+| Column Name |  Data Type  |   Details   |
+| ----------- | ----------- | ----------- |
+|id           | integer     | not null, primary key|
+| track_id    | string      | not null, foreign key |
 | user_id     | integer     | not null, foreign key |
 |created_at   | datetime    | not null |
 |updated_at   | datetime    | not null |
