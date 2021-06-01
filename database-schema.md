@@ -1,0 +1,50 @@
+## ```users```
+| Column Name |  Data Type  |   Details   |
+| ----------- | ----------- | ----------- |
+| id          | integer    | not null, primary key|
+| user_name   | string      | not null, unique |
+|profile_pic_url| string    | |
+|email        | string      | not null, indexed, unique|
+|hashedPW     | string      | not null |
+|created_at   | datetime    | not null |
+|updated_at   | datetime    | not null |
+
++ index on ```email, unique : true```
+
+## ```albums```
+| Column Name |  Data Type  |   Details   |
+| ----------- | ----------- | ----------- |
+|  id         | integer     | not null, primary key|
+| album_title | text        | not null |
+| user_id     | integer     | not null, foreign key |
+|created_at   | datetime    | not null |
+|updated_at   | datetime    | not null |
++ ```user_id``` references ```users``` table
+
+
+## ```tracks```
+| Column Name |  Data Type  |   Details   |
+| ----------- | ----------- | ----------- |
+|id           | integer     | not null, primary key|
+|song_title   | string      | not null, unique |
+| album_id    | string      | |
+| source_url  | string      | not null |
+| user_id     | integer     | not null, foreign key |
+|created_at   | datetime    | not null |
+|updated_at   | datetime    | not null |
+
++ ```album_id``` references ```albums``` table
++ ```user_id``` references ```users``` table
+
+## ```playlists```
+| Column Name |  Data Type  |   Details   |
+| ----------- | ----------- | ----------- |
+|id           | integer     | not null, primary key|
+|playlist_title| string      | not null |
+|  track_id   | string      | not null, foreign key |
+| user_id     | integer     | not null, foreign key |
+|created_at   | datetime    | not null |
+|updated_at   | datetime    | not null |
+
++ ```user_id``` references ```users``` table
++ ```track_id``` references ```tracks``` table
