@@ -1,4 +1,4 @@
-# Welcome to Podify Wiki!
+# Welcome to Jazzify Wiki!
 
 
 
