@@ -50,3 +50,15 @@
 
 + ```user_id``` references ```users``` table
 + ```track_id``` references ```tracks``` table
+
+## ```hearts```
+| Column Name |  Data Type  |   Details   |
+| ----------- | ----------- | ----------- |
+|id           | integer     | not null, primary key|
+| track_id    | string      | not null, foreign key |
+| user_id     | integer     | not null, foreign key |
+|created_at   | datetime    | not null |
+|updated_at   | datetime    | not null |
+
++ ```user_id``` references ```users``` table
++ ```track_id``` references ```tracks``` table
