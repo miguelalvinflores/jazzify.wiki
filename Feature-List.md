@@ -5,24 +5,21 @@
 - Logged in users are directed to their profile page
 - Logged out users are directed to the splash-page/signup
 ## 2. Hosting on Heroku
-## 3. Songs
-### 3.1 Albums
+## 3. Albums
 - Users can see a list of albums on the site.
 - Includes album cover, artist, (Bonus: upvote rating).
 - When clicked, takes us to the album page
 - Bonus: users can add tracks to their personal playlists.
-### 3.2 Songs
+## 4. Songs
 - Includes album cover, (Bonus: upvote rating).
 - Bonus: users can add tracks to their personal playlists.
-## 4. Profile Page
+## 5. Profile Page / playlist
 - Includes Profile Picture, and edit privileges if looking at own page.
 - Allow users to update their password, email, and login credentials
 - Access to the Playlists where they can delete and add tracks from their playlists. 
-
-## 5. Playlists
-- Displayed on the profile page.
+- Playlists displayed on the profile page.
 - Add a button on album page details that allow users to add the video to their playlists.
-## 6. Search (Tracks/Albums/Artists)
+## Bonus: Search (Tracks/Albums/Artists)
 - Find all content by matching the search term.
 ## Bonus: Hearts
 - Includes heart counts for tracks.
