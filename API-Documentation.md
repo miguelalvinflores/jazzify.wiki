@@ -5,6 +5,7 @@ This web app uses the following API routes to dynamically update the page to cre
 ## Playlists
 - A logged-in user profile can add or delete from their playlists with visible confirmation without causing a refresh/redirect.
 
+  + ```UPDATE```
   + ```POST /api/track/:trackId/playlist/:profileId```
   + ```DELETE /api/track/:trackId/playlist/:profileId```
 ## Hearts
