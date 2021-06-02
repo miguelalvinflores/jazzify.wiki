@@ -1,4 +1,4 @@
-![DB_Schema](https://user-images.githubusercontent.com/50999855/120403991-3a42c900-c2fa-11eb-8e1d-ef7801237d9b.PNG)
+![DB_Schema](https://user-images.githubusercontent.com/50999855/120515652-5c345e00-c383-11eb-873e-c171ce5d60c3.PNG)
 
 
 ## ```users```
@@ -13,17 +13,25 @@
 |updated_at   | datetime    | not null |
 
 + index on ```email, unique : true```
+## ```artists```
+| Column Name |  Data Type  |   Details   |
+| ----------- | ----------- | ----------- |
+|  id         | integer     | not null, primary key|
+| artist_name | string      | not null    |
+|created_at   | datetime    | not null |
+|updated_at   | datetime    | not null |
 
 ## ```albums```
 | Column Name |  Data Type  |   Details   |
 | ----------- | ----------- | ----------- |
 |  id         | integer     | not null, primary key|
 | album_title | text        | not null |
-| artist      | string      | not null, foreign key |
+| artist_id   | string      | not null, foreign key |
 | image_url   | string      | not null |
 |created_at   | datetime    | not null |
 |updated_at   | datetime    | not null |
 
++ ```artist_id``` references ```artists``` table
 
 
 ## ```tracks```
@@ -34,12 +42,13 @@
 | album_id    | string      | |
 | image_url   | string      | |
 | source_url  | string      | not null |
-| artist      | string      | not null, foreign key |
+| artist_id   | string      | not null, foreign key |
 |created_at   | datetime    | not null |
 |updated_at   | datetime    | not null |
 
 + ```album_id``` references ```albums``` table
 + ```user_id``` references ```users``` table
++ ```artist_id``` references ```artists``` table
 
 ## ```playlists```
 | Column Name |  Data Type  |   Details   |
